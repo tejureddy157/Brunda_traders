@@ -11,6 +11,7 @@ import About from '../components/About';
 import Features from '../components/Features';
 import Testimonials from '../components/Testimonials';
 import Contact from '../components/Contact';
+import Gallery from '../components/Gallery';
 import { WaveDivider, CurveDivider, GradientOrbs, AnimatedRicePlant } from '../components/Decorations';
 
 export default function HomePage() {
@@ -31,6 +32,7 @@ export default function HomePage() {
       <WaveDivider color="#FAF7F2" />
       <TrustSection />
       <About />
+      <Gallery />
       <div className="relative bg-white">
         <div className="absolute -left-4 top-20 opacity-10 hidden lg:block">
           <AnimatedRicePlant className="w-24 h-32" />

@@ -50,11 +50,27 @@ const stats = [
 export default function HeroCinematic() {
   const [scrollY, setScrollY] = useState(0);
   const [videoPlaying, setVideoPlaying] = useState(false);
+  const [bgIndex, setBgIndex] = useState(0);
+
+  const bgImages = [
+    '/images/gallery/Rice.jpg',
+    '/images/gallery/Rice_stock_photo__Image_of_crop,_indian,_market,_calories_-_3877854.jpg',
+    '/images/gallery/download_(2).jpg',
+    '/images/gallery/download_(3).jpg',
+    '/images/gallery/download_(7).jpg',
+  ];
 
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY);
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setBgIndex((prev) => (prev + 1) % bgImages.length);
+    }, 5000);
+    return () => clearInterval(interval);
   }, []);
 
   return (
@@ -64,13 +80,27 @@ export default function HeroCinematic() {
         id="home"
         className="relative min-h-screen flex items-center justify-center overflow-hidden"
       >
-        {/* Realistic rice field background image */}
-        <div className="absolute inset-0">
-          <img
-            src="https://images.pexels.com/photos/13888402/pexels-photo-13888402.jpeg?auto=compress&cs=tinysrgb&w=1920"
-            alt="Lush green rice paddy field in India"
-            className="w-full h-full object-cover"
-          />
+        {/* Parallax background slideshow from gallery images */}
+        <div className="absolute inset-0" style={{ transform: `translateY(${scrollY * 0.3}px) scale(1.1)` }}>
+          {[
+            '/images/gallery/Rice.jpg',
+            '/images/gallery/Rice_stock_photo__Image_of_crop,_indian,_market,_calories_-_3877854.jpg',
+            '/images/gallery/download_(2).jpg',
+            '/images/gallery/download_(3).jpg',
+            '/images/gallery/download_(7).jpg',
+          ].map((src, i) => (
+            <div
+              key={src}
+              className="absolute inset-0 transition-opacity duration-[2000ms]"
+              style={{ opacity: bgIndex === i ? 1 : 0 }}
+            >
+              <img
+                src={src}
+                alt="Rice field and harvest"
+                className="w-full h-full object-cover"
+              />
+            </div>
+          ))}
           {/* Gradient overlay for readability — deep emerald to dark */}
           <div
             className="absolute inset-0"
