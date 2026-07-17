@@ -9,10 +9,10 @@ const navLinks = [
 ];
 
 const brands = [
-  { name: 'Bullet Brand', variety: 'Jeera Kolam Rice', img: '/images/products/6.jpeg' },
-  { name: 'Brunda Bullet', variety: 'Jeera Kolam Rice', img: '/images/products/5.jpeg' },
-  { name: 'Life Line', variety: 'Sona Masoori', img: '/images/products/4.jpeg' },
-  { name: 'Brunda Gold', variety: 'Sona Masoori', img: '/images/products/3.jpeg' },
+  { name: 'Bullet Brand', variety: 'Jeera Kolam Rice', img: '/images/products/ChatGPT_Image_Jul_12,_2026,_01_01_14_PM.png' },
+  { name: 'Brunda Bullet', variety: 'Jeera Kolam Rice', img: '/images/products/ChatGPT_Image_Jul_12,_2026,_01_41_04_PM.png' },
+  { name: 'Life Line', variety: 'Sona Masoori', img: '/images/products/ChatGPT_Image_Jul_12,_2026,_01_29_02_PM.png' },
+  { name: 'Brunda Gold', variety: 'Sona Masoori', img: '/images/products/ChatGPT_Image_Jul_12,_2026,_01_21_53_PM.png' },
 ];
 
 const socials = [

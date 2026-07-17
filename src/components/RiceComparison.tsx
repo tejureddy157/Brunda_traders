@@ -8,14 +8,14 @@ const riceTypes = [
     brand: 'Life Line / Brunda Gold',
     color: 'bg-gold-500',
     light: 'bg-brand-50 border-brand-200',
-    image: '/images/products/4.jpeg',
+    image: '/images/products/ChatGPT_Image_Jul_12,_2026,_12_53_11_PM.png',
   },
   {
     name: 'Lachkari Kolam (Jeera)',
     brand: 'Bullet Brand / Brunda Bullet',
     color: 'bg-brand-600',
     light: 'bg-brand-50 border-brand-200',
-    image: '/images/products/6.jpeg',
+    image: '/images/products/ChatGPT_Image_Jul_12,_2026,_01_01_14_PM.png',
   },
   {
     name: 'Basmati',

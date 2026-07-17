@@ -88,10 +88,10 @@ export default function Hero() {
           <div className="hidden md:block relative">
             <div className="grid grid-cols-2 gap-4">
               {[
-                { src: '/images/products/6.jpeg', rotate: '-rotate-3', delay: '0ms' },
-                { src: '/images/products/3.jpeg', rotate: 'rotate-2', delay: '100ms' },
-                { src: '/images/products/4.jpeg', rotate: 'rotate-3', delay: '200ms' },
-                { src: '/images/products/5.jpeg', rotate: '-rotate-2', delay: '300ms' },
+                { src: '/images/products/ChatGPT_Image_Jul_12,_2026,_01_01_14_PM.png', rotate: '-rotate-3', delay: '0ms' },
+                { src: '/images/products/ChatGPT_Image_Jul_12,_2026,_01_21_53_PM.png', rotate: 'rotate-2', delay: '100ms' },
+                { src: '/images/products/ChatGPT_Image_Jul_12,_2026,_01_29_02_PM.png', rotate: 'rotate-3', delay: '200ms' },
+                { src: '/images/products/ChatGPT_Image_Jul_12,_2026,_01_41_04_PM.png', rotate: '-rotate-2', delay: '300ms' },
               ].map((img, i) => (
                 <div
                   key={i}
